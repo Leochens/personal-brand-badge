@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/Leochens/personal-brand-badge.git ~/.codex/skills/personal-brand-badge
+git clone https://github.com/Leochens/skill-personal-brand-badge.git ~/.codex/skills/personal-brand-badge
 ```
 
 然后可以这样告诉 Codex：

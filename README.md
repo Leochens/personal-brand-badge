@@ -16,7 +16,7 @@ A Codex skill for adding the GuanTou Lab personal brand badge to projects. It he
 ## Installation
 
 ```bash
-git clone https://github.com/Leochens/personal-brand-badge.git ~/.codex/skills/personal-brand-badge
+git clone https://github.com/Leochens/skill-personal-brand-badge.git ~/.codex/skills/personal-brand-badge
 ```
 
 Then ask Codex:
