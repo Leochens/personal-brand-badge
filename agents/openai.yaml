@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Brand Badge"
+  short_description: "Embed your GuanTou portfolio badge anywhere"
+  default_prompt: "Use $personal-brand-badge to add my portfolio badge to this project."
