@@ -4,6 +4,8 @@
 
 [![罐头实验室](https://world.guantou.site/badge.svg?theme=dark&accent=red&lang=zh&size=sm)](https://world.guantou.site/)
 
+![Personal Brand Badge 介绍图](assets/cover.svg)
+
 这是一个用于添加 GuanTou Lab 个人品牌徽章的 Codex skill。它会帮助 agent 在 README、文档、网站、应用、落地页、页脚、页头、关于页面、侧边栏、包页面和项目模板中放置带链接的品牌徽章。
 
 ## 它适合做什么

@@ -4,6 +4,8 @@
 
 [![GuanTou Lab](https://world.guantou.site/badge.svg?theme=dark&accent=red&lang=en&size=sm)](https://world.guantou.site/)
 
+![Personal Brand Badge preview](assets/cover.svg)
+
 A Codex skill for adding the GuanTou Lab personal brand badge to projects. It helps an agent place a linked badge in README files, docs, websites, apps, landing pages, footers, headers, about pages, sidebars, package pages, and project templates.
 
 ## What It Helps With
